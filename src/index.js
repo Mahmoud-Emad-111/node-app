@@ -18,7 +18,6 @@ app.listen(PORT, () => {
 
 app.get('/',(req,res)=>res.send(
   ` <h1>Hello, World!</h1> 
-    <p>Server: ${os.hostname()}</p>
 
   `
 
