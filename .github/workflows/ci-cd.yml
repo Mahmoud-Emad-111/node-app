@@ -72,8 +72,8 @@ jobs:
           push: true
 
           tags: |
-            ${{ secrets.DOCKERHUB_USERNAME }}/myapp:production
-            ${{ secrets.DOCKERHUB_USERNAME }}/myapp:${{ github.sha }}
+            ${{ secrets.DOCKERHUB_USERNAME }}/node-app:production
+            ${{ secrets.DOCKERHUB_USERNAME }}/node-app:${{ github.sha }}
 
           cache-from: type=gha
           cache-to: type=gha,mode=max
